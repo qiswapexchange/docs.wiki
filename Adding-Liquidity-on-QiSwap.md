@@ -1,7 +1,3 @@
-# Adding Liquidity on QiSwap
-
-
-
 #### Adding liquidity is just as easy as Swapping tokens on QiSwap. 
 
  
