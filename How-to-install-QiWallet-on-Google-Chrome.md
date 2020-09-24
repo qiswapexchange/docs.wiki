@@ -1,0 +1,1 @@
+For the first QiSwap Testnet, we will need to install QiWallet manually on Google Chrome. This won't be necessary when QiWallet is listed on the Chrome marketplace.
