@@ -3,17 +3,17 @@ For the first QiSwap Testnet, we will need to install QiWallet manually on Googl
 
 For the time being, let's follow these instructions to install QiWallet on Google Chrome and use it for the QiSwap Testnet.
 
-![](https://qiswap.s3.us-east-2.amazonaws.com/installQiWallet/1.png)
+![](https://qiswap.s3.us-east-2.amazonaws.com/installQiWallet/111.png)
 
 1. Install QiWallet from the Google Chrome marketplace or by clicking on "Download QiWallet here" on QiSwap website
 
-![](https://qiswap.s3.us-east-2.amazonaws.com/installQiWallet/2.png)
+![](https://qiswap.s3.us-east-2.amazonaws.com/installQiWallet/22.png)
 
 2. Make sure that the publisher is "QiSwap" and then Click on "Add To Chrome"
 
 
 
-![](https://qiswap.s3.us-east-2.amazonaws.com/installQiWallet/2.png)
+![](https://qiswap.s3.us-east-2.amazonaws.com/installQiWallet/33.png)
 
 3. QiWallet has been installed!
 
