@@ -6,11 +6,17 @@ First, we'll start with creating the QRC20 token, we're using the openzeppelin E
 3. Next, we create a basic token contract as such: 
 
 ` // SPDX-License-Identifier: MITpragma solidity ^0.6.0;
+
  import "./openzeppelin-contracts/contracts/token/ERC20/ERC20.sol";
+
  contract Token is ERC20 {  
+
  uint256 private _initialSupply=1000000000*10**18;
+
  constructor() public ERC20("Token", "TOKEN"){
+
 _mint(msg.sender, _initialSupply);
+
 }}`
 
 4. Make changes as you wish. Supply, name, ticker, decimals are all options to change in the contract. 
